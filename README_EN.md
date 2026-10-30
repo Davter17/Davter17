@@ -32,6 +32,7 @@
 <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" />
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
 <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
+<img src="https://img.shields.io/badge/COBOL-F17947?style=for-the-badge" />
 </td>
 </tr>
 <tr>
@@ -71,6 +72,9 @@
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
 <img src="https://img.shields.io/badge/PrestaShop-DF0067?style=for-the-badge&logo=prestashop&logoColor=white" />
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
+<img src="https://img.shields.io/badge/JCL-054FAD?style=for-the-badge" />
+<img src="https://img.shields.io/badge/IBM_z%2FOS-052FAD?style=for-the-badge&logo=ibm&logoColor=white" />
 </td>
 </tr>
 </table>
@@ -83,34 +87,40 @@
 
 <table>
 <tr>
+<td align="center"><a href="https://github.com/Davter17/Cobol" target="_blank"><img src="images/CobolEmpresarial.jpg" width="250" alt="CobolEmpresarial" /></a></td>
 <td align="center"><a href="https://github.com/Alvaro297/DSLR" target="_blank"><img src="images/DSLR2.jpg" width="250" alt="DSLR2" /></a></td>
 <td align="center"><a href="https://store.steampowered.com/app/5033150/7_Deaths_1_Life/" target="_blank"><img src="images/7Deaths1Life.png" width="250" alt="7Deaths1Life" /></a></td>
 <td align="center"><a href="https://github.com/Davter17/ft_linear_regression" target="_blank"><img src="images/LinearRegresion.jpg" width="250" alt="LinearRegresion" /></a></td>
-<td align="center"><a href="https://github.com/Davter17/n-puzzle" target="_blank"><img src="images/NPuzzle.jpg" width="250" alt="NPuzzle" /></a></td>
 </tr>
 <tr>
+<td align="center"><a href="https://github.com/Davter17/n-puzzle" target="_blank"><img src="images/NPuzzle.jpg" width="250" alt="NPuzzle" /></a></td>
 <td align="center"><a href="https://icarusflightgames.com/" target="_blank"><img src="images/icarusWeb.png" width="250" alt="icarusWeb" /></a></td>
 <td align="center"><a href="https://store.steampowered.com/app/2381570/Circus_of_the_Moon/" target="_blank"><img src="images/CircusOfTheMoon.png" width="250" alt="CircusOfTheMoon" /></a></td>
 <td align="center"><a href="https://github.com/Alvaro297/ft_transcendence" target="_blank"><img src="images/Transcendence.jpg" width="250" alt="Transcendence" /></a></td>
-<td align="center"><a href="https://github.com/Alvaro297/webserv" target="_blank"><img src="images/Webserv.jpg" width="250" alt="Webserv" /></a></td>
 </tr>
 <tr>
+<td align="center"><a href="https://github.com/Alvaro297/webserv" target="_blank"><img src="images/Webserv.jpg" width="250" alt="Webserv" /></a></td>
 <td align="center"><a href="https://github.com/Davter17/Inception" target="_blank"><img src="images/Inception.jpg" width="250" alt="Inception" /></a></td>
 <td align="center"><a href="https://github.com/manuelcuesta2005/cub3d" target="_blank"><img src="images/Cub3D.jpg" width="250" alt="Cub3D" /></a></td>
 <td align="center"><a href="https://github.com/Davter17/42-03_minishell" target="_blank"><img src="images/Minishell.jpg" width="250" alt="Minishell" /></a></td>
-<td align="center"><a href="https://github.com/Davter17/42-03_philosophers" target="_blank"><img src="images/Philosophers.jpg" width="250" alt="Philosophers" /></a></td>
 </tr>
 <tr>
+<td align="center"><a href="https://github.com/Davter17/42-03_philosophers" target="_blank"><img src="images/Philosophers.jpg" width="250" alt="Philosophers" /></a></td>
 <td align="center"><a href="https://github.com/Davter17/42-02_pushSwap" target="_blank"><img src="images/PushSwap.jpg" width="250" alt="PushSwap" /></a></td>
 <td align="center"><a href="https://github.com/Davter17/42-02_pipex" target="_blank"><img src="images/Pipex.jpg" width="250" alt="Pipex" /></a></td>
 <td align="center"><a href="https://github.com/Davter17/42-02_so_long" target="_blank"><img src="images/SoLong.jpg" width="250" alt="SoLong" /></a></td>
-<td align="center"><a href="https://github.com/Davter17/42-01_born2BeRoot" target="_blank"><img src="images/BornToBeRoot.jpg" width="250" alt="BornToBeRoot" /></a></td>
 </tr>
 <tr>
+<td align="center"><a href="https://github.com/Davter17/42-01_born2BeRoot" target="_blank"><img src="images/BornToBeRoot.jpg" width="250" alt="BornToBeRoot" /></a></td>
 <td align="center"><a href="https://github.com/Davter17/42-01_getNextLine" target="_blank"><img src="images/GetNextLine.jpg" width="250" alt="GetNextLine" /></a></td>
 <td align="center"><a href="https://github.com/Davter17/42-01_printf" target="_blank"><img src="images/Printf.jpg" width="250" alt="Printf" /></a></td>
 <td align="center"><a href="https://github.com/Davter17/42-00_Libft" target="_blank"><img src="images/Libft.png" width="250" alt="Libft" /></a></td>
+</tr>
+<tr>
 <td align="center"><a href="https://github.com/Davter17/Piscine42" target="_blank"><img src="images/Pool.jpg" width="250" alt="Pool" /></a></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
@@ -224,6 +234,33 @@ My training at **42 Madrid** (the most demanding programming program in Spain, b
 - ⌨️ Keyboard and mouse event management
 
 **Stack:** C | MiniLibX | Raycasting | Software graphics
+
+---
+
+### 🏦 COBOL Banking Batch System | Banking Batch Processing System
+<a href="https://github.com/Davter17/Cobol" target="_blank">
+<img src="https://img.shields.io/badge/View_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+**What I did:** Complete development of an enterprise banking batch processing system in COBOL, following IBM z/OS mainframe standards with full traceability, validations, and professional report generation.
+
+**Key achievements:**
+- 🏦 Batch processing of **multiple transaction types**: transfers, deposits, withdrawals, and payments
+- 🔒 **7-level cascade validation** (E001-E007): accounts, balances, blocks, amounts, duplicates, status, and daily limits
+- 💰 Automatic commission calculation per operation type (0.1% transfers, €2 withdrawals, 0.05% payments)
+- 📊 Generation of **4 professional reports**: daily report, audit log, error log, and operations history
+- 🖥️ **Complete JCL** for IBM z/OS mainframe execution (BANKJOB.jcl, SORTJOB.jcl)
+- 🧪 17 documented test cases (happy path, error path, edge cases)
+- 🤖 Automation scripts: compilation, execution, data generation, and integrity verification
+
+**Stack:** COBOL (GnuCOBOL) | Copybooks | JCL | Bash | IBM z/OS | WSL
+
+**COBOL concepts demonstrated:**
+- Complete divisions: IDENTIFICATION, ENVIRONMENT, DATA, PROCEDURE
+- Data structures: PIC, levels 01/05/88, REDEFINES
+- File handling: OPEN, READ, WRITE, REWRITE, CLOSE with FILE STATUS
+- Reusable copybooks: BANK-ACCOUNT, BANK-TRANSACTION, BANK-ERRORS, BANK-COMMON
+- Enterprise JCL: Job cards, EXEC, DD statements, DISP, cataloging
 
 ---
 
