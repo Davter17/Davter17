@@ -16,7 +16,7 @@ def project_thumbnail(project):
     title = escape(labels[0] if labels else Path(filename).stem)
     image = (
         f'<img src="images/{escape(filename)}" alt="{title}" title="{title}" '
-        'width="140" height="79">'
+        'width="116" height="65">'
     )
     return f'<a href="{escape(url)}">{image}</a>' if url else image
 
