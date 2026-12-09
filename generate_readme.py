@@ -11,24 +11,20 @@ START = "<!-- project-gallery:start -->"
 END = "<!-- project-gallery:end -->"
 
 
-def project_cell(project):
+def project_thumbnail(project):
     filename, url, _, *labels = project
     title = escape(labels[0] if labels else Path(filename).stem)
-    image = f'<img src="images/{escape(filename)}" alt="{title}" width="300">'
-    content = f"{image}<br><strong>{title}</strong>"
-    if url:
-        content = f'<a href="{escape(url)}">{content}</a>'
-    return f'<td align="center">{content}</td>'
+    image = (
+        f'<img src="images/{escape(filename)}" alt="{title}" title="{title}" '
+        'width="140" height="79">'
+    )
+    return f'<a href="{escape(url)}">{image}</a>' if url else image
 
 
 def main():
     projects = json.loads((ROOT / "info.json").read_text(encoding="utf-8"))
-    cells = [project_cell(project) for project in projects if project[2]]
-    rows = [
-        "<tr>\n" + "\n".join(cells[i : i + 2]) + "\n</tr>"
-        for i in range(0, len(cells), 2)
-    ]
-    gallery = "\n".join(["<table>", *rows, "</table>"]) if rows else ""
+    thumbnails = [project_thumbnail(project) for project in projects if project[2]]
+    gallery = "\n".join(['<p align="center">', *thumbnails, "</p>"]) if thumbnails else ""
 
     for filename in ("README.md", "README_EN.md"):
         path = ROOT / filename
