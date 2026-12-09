@@ -1,24 +1,116 @@
 [
-  ["Pool.jpg", "https://github.com/Davter17/Piscine42", 1],
-  ["Libft.png", "https://github.com/Davter17/42-00_Libft", 1],
-  ["Printf.jpg", "https://github.com/Davter17/42-01_printf", 1],
-  ["GetNextLine.jpg", "https://github.com/Davter17/42-01_getNextLine", 1],
-  ["BornToBeRoot.jpg", "https://github.com/Davter17/42-01_born2BeRoot", 1],
-  ["SoLong.jpg", "https://github.com/Davter17/42-02_so_long", 1],
-  ["Pipex.jpg", "https://github.com/Davter17/42-02_pipex", 1],
-  ["PushSwap.jpg", "https://github.com/Davter17/42-02_pushSwap", 1],
-  ["Philosophers.jpg", "https://github.com/Davter17/42-03_philosophers", 1],
-  ["Minishell.jpg", "https://github.com/Davter17/42-03_minishell", 1],
-  ["Cub3D.jpg", "https://github.com/manuelcuesta2005/cub3d", 1],
-  ["CPP.jpg", "", 0],
-  ["Inception.jpg", "https://github.com/Davter17/Inception", 1],
-  ["Webserv.jpg", "https://github.com/Alvaro297/webserv", 1],
-  ["Transcendence.jpg", "https://github.com/Alvaro297/ft_transcendence", 1],
-  ["CircusOfTheMoon.png", "https://store.steampowered.com/app/2381570/Circus_of_the_Moon/", 1],
-  ["icarusWeb.png", "https://icarusflightgames.com/", 1],
-  ["NPuzzle.jpg", "https://github.com/Davter17/n-puzzle", 1],
-  ["LinearRegresion.jpg", "https://github.com/Davter17/ft_linear_regression", 1],
-  ["7Deaths1Life.png", "https://store.steampowered.com/app/5033150/7_Deaths_1_Life/", 1],
-  ["DSLR2.jpg", "https://github.com/Alvaro297/DSLR", 1],
-  ["CobolEmpresarial.jpg", "https://github.com/Davter17/Cobol", 1]
+  [
+    "NPuzzle.jpg",
+    "https://github.com/Davter17/n-puzzle",
+    1,
+    "N-Puzzle"
+  ],
+  [
+    "Minishell.jpg",
+    "https://github.com/Davter17/42-03_minishell",
+    1,
+    "Minishell"
+  ],
+  [
+    "CobolEmpresarial.jpg",
+    "https://github.com/Davter17/Cobol",
+    1,
+    "COBOL Banking Batch"
+  ],
+  [
+    "CircusOfTheMoon.png",
+    "https://store.steampowered.com/app/2381570/Circus_of_the_Moon/",
+    1,
+    "Circus of the Moon"
+  ],
+  [
+    "Pool.jpg",
+    "https://github.com/Davter17/Piscine42",
+    0
+  ],
+  [
+    "Libft.png",
+    "https://github.com/Davter17/42-00_Libft",
+    0
+  ],
+  [
+    "Printf.jpg",
+    "https://github.com/Davter17/42-01_printf",
+    0
+  ],
+  [
+    "GetNextLine.jpg",
+    "https://github.com/Davter17/42-01_getNextLine",
+    0
+  ],
+  [
+    "BornToBeRoot.jpg",
+    "https://github.com/Davter17/42-01_born2BeRoot",
+    0
+  ],
+  [
+    "SoLong.jpg",
+    "https://github.com/Davter17/42-02_so_long",
+    0
+  ],
+  [
+    "Pipex.jpg",
+    "https://github.com/Davter17/42-02_pipex",
+    0
+  ],
+  [
+    "PushSwap.jpg",
+    "https://github.com/Davter17/42-02_pushSwap",
+    0
+  ],
+  [
+    "Philosophers.jpg",
+    "https://github.com/Davter17/42-03_philosophers",
+    0
+  ],
+  [
+    "Cub3D.jpg",
+    "https://github.com/manuelcuesta2005/cub3d",
+    0
+  ],
+  [
+    "CPP.jpg",
+    "",
+    0
+  ],
+  [
+    "Inception.jpg",
+    "https://github.com/Davter17/Inception",
+    0
+  ],
+  [
+    "Webserv.jpg",
+    "https://github.com/Alvaro297/webserv",
+    0
+  ],
+  [
+    "Transcendence.jpg",
+    "https://github.com/Alvaro297/ft_transcendence",
+    0
+  ],
+  [
+    "icarusWeb.png",
+    "https://icarusflightgames.com/",
+    0
+  ],
+  [
+    "LinearRegresion.jpg",
+    "https://github.com/Davter17/ft_linear_regression",
+    0
+  ],
+  [
+    "7Deaths1Life.png",
+    "https://store.steampowered.com/app/5033150/7_Deaths_1_Life/",
+    0
+  ],
+  [
+    "DSLR2.jpg",
+    "https://github.com/Alvaro297/DSLR",
+    0
+  ]
 ]

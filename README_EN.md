@@ -1,77 +1,48 @@
-[Versión en español](README.md)
-
 # Mario Picó Busquier
 
 **Full-stack and backend developer · Alicante, Spain**
 
-I developed and deployed an inventory management application with PHP, Laravel, and MySQL. My public projects cover REST APIs, databases, and web interfaces.
+I build web applications with APIs, databases, and interfaces that solve practical problems. At Goto System Idella I developed and deployed an inventory management application with **PHP, Laravel, and MySQL**.
 
-[LinkedIn](https://www.linkedin.com/in/mario-pic%C3%B3-busquier-144442140/)
+[Portfolio](https://mariopico.site/) · [LinkedIn](https://www.linkedin.com/in/mario-pic%C3%B3-busquier-144442140/) · [Versión en español](README.md)
 
-## Featured projects
+## Projects to start with
 
-| Project | What to explore | Technologies |
-| --- | --- | --- |
-| [Service Desk AI](https://github.com/Davter17/Globant02_ServiceDeskai) | Incident management with geolocation, real-time chat, and role-based access. | React · Express · MongoDB · Socket.IO · Docker |
-| [English Class](https://github.com/Davter17/EnglishTeacher) | English-learning app that generates readings and quizzes and saves vocabulary for practice. | React · Express · SQLite · Gemini |
-| [PokéCreator](https://github.com/Davter17/Globant01_PokeCreator) | Four-step creation wizard with Google sign-in and image generation. | React · TypeScript · Vite · Vitest |
-| [N-Puzzle](https://github.com/Davter17/n-puzzle) | Sliding-puzzle visualizer for comparing search heuristics and animating solutions. | Python · Flask · A* |
-| [Minishell](https://github.com/Davter17/42-03_minishell) | Command interpreter with process execution, pipes, redirections, and built-ins. | C · POSIX · GNU Readline |
-| [COBOL Banking Batch](https://github.com/Davter17/Cobol) | Batch transaction processing demo with business validation, fees, and audit reports. | COBOL · JCL |
+### Service Desk AI
 
-## Professional experience
+Users can file incidents with a location and an image, track them from a dashboard, and follow up in chat. The repository includes a REST API, role-based access, backend tests, and a Docker Compose setup.
 
-- **Goto System Idella** · Developed and deployed a web application for inventory management using Laravel, MySQL, and jQuery.
-- **Icarus Flight Games** · Led development of *Circus of the Moon*, working on game logic, dialogue, and events in Python, and built the studio website. [Steam](https://store.steampowered.com/app/2381570/Circus_of_the_Moon/) · [Studio website](https://icarusflightgames.com/)
+**React · Node.js · Express · MongoDB · Socket.IO · Docker**
 
-Programming training at **42 Madrid**.
+[Explore the code and local setup](https://github.com/Davter17/Globant02_ServiceDeskai)
 
-<details>
-<summary>View the project gallery</summary>
+### English Class
 
-## Projects
+The app generates custom readings and quizzes, keeps a reading history, and prioritizes frequently missed vocabulary during review. The Express API stores progress in SQLite and integrates Gemini for content generation.
 
-<div align="center">
+**React · Node.js · Express · SQLite · Gemini**
 
+[Explore the code and walkthrough](https://github.com/Davter17/EnglishTeacher)
+
+## Project gallery
+
+<!-- project-gallery:start -->
 <table>
 <tr>
-<td align="center"><a href="https://github.com/Davter17/Cobol" target="_blank"><img src="images/CobolEmpresarial.jpg" width="250" alt="CobolEmpresarial" /></a></td>
-<td align="center"><a href="https://github.com/Alvaro297/DSLR" target="_blank"><img src="images/DSLR2.jpg" width="250" alt="DSLR2" /></a></td>
-<td align="center"><a href="https://store.steampowered.com/app/5033150/7_Deaths_1_Life/" target="_blank"><img src="images/7Deaths1Life.png" width="250" alt="7Deaths1Life" /></a></td>
-<td align="center"><a href="https://github.com/Davter17/ft_linear_regression" target="_blank"><img src="images/LinearRegresion.jpg" width="250" alt="LinearRegresion" /></a></td>
+<td align="center"><a href="https://github.com/Davter17/n-puzzle"><img src="images/NPuzzle.jpg" alt="N-Puzzle" width="300"><br><strong>N-Puzzle</strong></a></td>
+<td align="center"><a href="https://github.com/Davter17/42-03_minishell"><img src="images/Minishell.jpg" alt="Minishell" width="300"><br><strong>Minishell</strong></a></td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/Davter17/n-puzzle" target="_blank"><img src="images/NPuzzle.jpg" width="250" alt="NPuzzle" /></a></td>
-<td align="center"><a href="https://icarusflightgames.com/" target="_blank"><img src="images/icarusWeb.png" width="250" alt="icarusWeb" /></a></td>
-<td align="center"><a href="https://store.steampowered.com/app/2381570/Circus_of_the_Moon/" target="_blank"><img src="images/CircusOfTheMoon.png" width="250" alt="CircusOfTheMoon" /></a></td>
-<td align="center"><a href="https://github.com/Alvaro297/ft_transcendence" target="_blank"><img src="images/Transcendence.jpg" width="250" alt="Transcendence" /></a></td>
-</tr>
-<tr>
-<td align="center"><a href="https://github.com/Alvaro297/webserv" target="_blank"><img src="images/Webserv.jpg" width="250" alt="Webserv" /></a></td>
-<td align="center"><a href="https://github.com/Davter17/Inception" target="_blank"><img src="images/Inception.jpg" width="250" alt="Inception" /></a></td>
-<td align="center"><a href="https://github.com/manuelcuesta2005/cub3d" target="_blank"><img src="images/Cub3D.jpg" width="250" alt="Cub3D" /></a></td>
-<td align="center"><a href="https://github.com/Davter17/42-03_minishell" target="_blank"><img src="images/Minishell.jpg" width="250" alt="Minishell" /></a></td>
-</tr>
-<tr>
-<td align="center"><a href="https://github.com/Davter17/42-03_philosophers" target="_blank"><img src="images/Philosophers.jpg" width="250" alt="Philosophers" /></a></td>
-<td align="center"><a href="https://github.com/Davter17/42-02_pushSwap" target="_blank"><img src="images/PushSwap.jpg" width="250" alt="PushSwap" /></a></td>
-<td align="center"><a href="https://github.com/Davter17/42-02_pipex" target="_blank"><img src="images/Pipex.jpg" width="250" alt="Pipex" /></a></td>
-<td align="center"><a href="https://github.com/Davter17/42-02_so_long" target="_blank"><img src="images/SoLong.jpg" width="250" alt="SoLong" /></a></td>
-</tr>
-<tr>
-<td align="center"><a href="https://github.com/Davter17/42-01_born2BeRoot" target="_blank"><img src="images/BornToBeRoot.jpg" width="250" alt="BornToBeRoot" /></a></td>
-<td align="center"><a href="https://github.com/Davter17/42-01_getNextLine" target="_blank"><img src="images/GetNextLine.jpg" width="250" alt="GetNextLine" /></a></td>
-<td align="center"><a href="https://github.com/Davter17/42-01_printf" target="_blank"><img src="images/Printf.jpg" width="250" alt="Printf" /></a></td>
-<td align="center"><a href="https://github.com/Davter17/42-00_Libft" target="_blank"><img src="images/Libft.png" width="250" alt="Libft" /></a></td>
-</tr>
-<tr>
-<td align="center"><a href="https://github.com/Davter17/Piscine42" target="_blank"><img src="images/Pool.jpg" width="250" alt="Pool" /></a></td>
-<td></td>
-<td></td>
-<td></td>
+<td align="center"><a href="https://github.com/Davter17/Cobol"><img src="images/CobolEmpresarial.jpg" alt="COBOL Banking Batch" width="300"><br><strong>COBOL Banking Batch</strong></a></td>
+<td align="center"><a href="https://store.steampowered.com/app/2381570/Circus_of_the_Moon/"><img src="images/CircusOfTheMoon.png" alt="Circus of the Moon" width="300"><br><strong>Circus of the Moon</strong></a></td>
 </tr>
 </table>
+<!-- project-gallery:end -->
 
-</div>
+## More on GitHub
 
-</details>
+- **[PokéCreator](https://github.com/Davter17/Globant01_PokeCreator)** · React and TypeScript creation wizard with Google sign-in and Vitest tests.
+- **[Inception](https://github.com/Davter17/Inception)** · Infrastructure with Docker, NGINX, TLS, and MariaDB.
+- **[SCOP](https://github.com/Davter17/scop)** · 3D model viewer in C++ and OpenGL.
+
+I led development on *Circus of the Moon* at Icarus Flight Games and worked on game logic, dialogue, and events in Python. Programming training at **42 Madrid**.
