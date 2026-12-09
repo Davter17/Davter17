@@ -3,7 +3,8 @@
     "CobolEmpresarial.jpg",
     "https://github.com/Davter17/Cobol",
     1,
-    "COBOL Banking Batch"
+    "COBOL Banking Batch",
+    true
   ],
   [
     "DSLR2.jpg",
@@ -27,7 +28,8 @@
     "NPuzzle.jpg",
     "https://github.com/Davter17/n-puzzle",
     1,
-    "N-Puzzle"
+    "N-Puzzle",
+    true
   ],
   [
     "icarusWeb.png",
@@ -39,7 +41,8 @@
     "CircusOfTheMoon.png",
     "https://store.steampowered.com/app/2381570/Circus_of_the_Moon/",
     1,
-    "Circus of the Moon"
+    "Circus of the Moon",
+    true
   ],
   [
     "Transcendence.jpg",
@@ -57,7 +60,8 @@
     "Inception.jpg",
     "https://github.com/Davter17/Inception",
     1,
-    "Inception"
+    "Inception",
+    true
   ],
   [
     "CPP.jpg",
@@ -75,7 +79,8 @@
     "Minishell.jpg",
     "https://github.com/Davter17/42-03_minishell",
     1,
-    "Minishell"
+    "Minishell",
+    true
   ],
   [
     "Philosophers.jpg",
